@@ -1,0 +1,13 @@
+{
+  "name": "tanstack-ai-openrouter-cachecontrol-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node repro.mjs"
+  },
+  "dependencies": {
+    "@tanstack/ai": "0.34.0",
+    "@tanstack/ai-openrouter": "0.14.2",
+    "@openrouter/sdk": "0.12.35"
+  }
+}
